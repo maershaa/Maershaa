@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Valeriia 👋</h1>
-<h3 align="center">🚀 Frontend Developer | React • Redux Toolkit • Supabase</h3>
+<h3 align="center">🚀 Frontend Developer | JS • TS • React • Redux Toolkit • Supabase</h3>
 <p align="center">⚖️ Ex-lawyer turned developer — now building clean, user-friendly web apps</p>
 
 <p align="center">
