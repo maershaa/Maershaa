@@ -52,7 +52,7 @@ Commercial corporate website for a metal packaging manufacturer. Built with a fo
 
 Recipe management SPA with authentication, protected routes, image uploads, and favorites. Backend fully powered by Supabase (PostgreSQL, Auth, Storage, RLS).
 
-`React 19` `Redux Toolkit` `React Router v7` `Styled Components` `Supabase`
+`React 19` `Redux Toolkit` `TypeScript` `React Router v7` `Styled Components` `Supabase`
 
 ---
 
