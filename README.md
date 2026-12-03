@@ -33,6 +33,9 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat\&logo=supabase\&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white)
+![i18next](https://img.shields.io/badge/i18next-26A69A?style=flat&logo=i18next&logoColor=white)
+![Formik](https://img.shields.io/badge/Formik-2563EB?style=flat&logo=formik&logoColor=white)
+
 
 **Also comfortable with:** client-side routing & protected routes, authentication flows, responsive/mobile-first layouts, REST API integration, internationalization, theming, form validation
 
@@ -50,7 +53,7 @@ Commercial corporate website for a metal packaging manufacturer. Built with a fo
 
 **[🍽️ Yumly — Recipe Management App](https://github.com/Maershaa/Yumly-Recipe-App)**
 
-Recipe management SPA with authentication, protected routes, image uploads, and favorites. Backend fully powered by Supabase (PostgreSQL, Auth, Storage, RLS).
+Yumly is a SPA for creating, managing, and discovering recipes. Implemented user authentication with email verification, password recovery and updates, protected routes, full recipe CRUD, image uploads, filtering by tags and cuisine, favorites, light/dark theme, and responsive layouts. Backend fully powered by Supabase (PostgreSQL, Auth, Storage, and Row Level Security).
 
 `React 19` `Redux Toolkit` `TypeScript` `React Router v7` `Styled Components` `Supabase`
 
